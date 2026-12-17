@@ -1,4 +1,5 @@
 maintainers:
-  - github: TomoTsuyuki     # Tomo's account for now; update later if needed
+  - github: catalyst
+    name: Catalyst IT
 security-contact: https://www.catalyst-au.net/security
 labels: [fully-free, commercial-support-available]
